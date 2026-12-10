@@ -76,4 +76,7 @@ end
 ybus
 ```
 # OUTPUT:
+<img width="750" height="745" alt="image" src="https://github.com/user-attachments/assets/a38a238f-41ef-4acc-bc4b-9ebadc99ad43" />
+
 # RESULT:
+The bus admittance matrix for the given power system network by inspection method is obtained
